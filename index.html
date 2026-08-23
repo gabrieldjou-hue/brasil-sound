@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aluguel de Equipamentos para Eventos no Rio de Janeiro | Brasil Sound</title>
+  <meta name="description" content="Aluguel de equipamentos e estrutura para eventos no Rio de Janeiro. Sonorização, iluminação, painel de LED, palcos, tendas e geradores para shows, eventos corporativos, congressos e feiras. Solicite um orçamento.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aluguel de Equipamentos e Estrutura para Eventos no Rio de Janeiro | Brasil Sound">
+  <meta property="og:description" content="Sonorização, iluminação, painéis de LED, palcos, tendas e geradores para eventos corporativos, shows, congressos e feiras no Rio de Janeiro e região.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.brasilsound.com.br">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Brasil Sound",
+    "description": "Aluguel de equipamentos e estrutura para eventos no Rio de Janeiro: sonorização, iluminação, painel de LED, palcos, tendas e geradores",
+    "url": "https://www.brasilsound.com.br",
+    "telephone": "+55-21-968133247",
+    "address": { "@type": "PostalAddress", "addressRegion": "RJ", "addressLocality": "Rio de Janeiro", "addressCountry": "BR" },
+    "areaServed": "Rio de Janeiro e Região",
+    "serviceType": ["Sonorização", "Iluminação", "Painel LED", "Palcos", "Tendas", "Geradores"]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23AEC836'/><text y='24' x='4' font-size='22' font-family='Arial'>🎵</text></svg>">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Background halftone canvas (fixed, fullscreen) -->
+  <canvas id="halftone-canvas" aria-hidden="true"></canvas>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav id="navbar" role="navigation" aria-label="Navegação principal">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Brasil Sound — Início">
+        <img src="assets/logo.png" alt="Logo Brasil Sound" class="nav-logo-img">
+      </a>
+
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="#simulador"   class="nav-link highlight-link">Simular Orçamento</a></li>
+        <li><a href="#sobre"       class="nav-link">Sobre</a></li>
+        <li><a href="#servicos"    class="nav-link">Serviços & Kits</a></li>
+        <li><a href="#portfolio"   class="nav-link">Portfólio</a></li>
+        <li><a href="#garantias"   class="nav-link">Garantias</a></li>
+        <li><a href="#atuacao"     class="nav-link">Atuação</a></li>
+        <li><a href="#contato"     class="nav-link">Contato</a></li>
+      </ul>
+
+      <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20r%C3%A1pido%20para%20meu%20evento." target="_blank" rel="noopener" class="nav-cta" aria-label="Solicitar orçamento via WhatsApp">
+        💬 Orçamento Grátis
+      </a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero" aria-label="Apresentação Brasil Sound">
+    <!-- 3D Equalizer Canvas -->
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+    <!-- Véu de legibilidade atrás do texto -->
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <!-- Background glows -->
+    <div class="hero-bg-glow hero-bg-glow-1" aria-hidden="true"></div>
+    <div class="hero-bg-glow hero-bg-glow-2" aria-hidden="true"></div>
+    <div class="hero-bg-glow hero-bg-glow-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-trust-badge">
+        <span class="pulse-dot"></span> Resposta em até 15 min no WhatsApp · Atendimento em todo o RJ
+      </div>
+
+      <h1 class="hero-title">
+        Aluguel de Equipamentos e<br>
+        Estrutura Completa para <span class="highlight glitch">Eventos</span><br>
+        no Rio de Janeiro
+      </h1>
+
+      <p class="hero-subtitle">
+        Sonorização, Iluminação Cênica, Painéis de LED 4K, Palcos, Tendas e Geradores Silenciados para Shows, Eventos Corporativos, Festas e Casamentos.
+      </p>
+
+      <p class="hero-sub-complement">
+        Direção técnica com <strong>+20 anos de experiência</strong> (Copa do Mundo, Olimpíadas e grandes shows). Dimensionamos com precisão a estrutura ideal para o seu evento com total segurança.
+      </p>
+
+      <div class="hero-tags">
+        <span class="hero-tag">🔊 Som PA Line Array</span>
+        <span class="hero-tag">💡 Luz Moving Head Beam</span>
+        <span class="hero-tag">📺 Painel LED 4K</span>
+        <span class="hero-tag">🏗️ Palcos & Treliças</span>
+        <span class="hero-tag">⛺ Tendas</span>
+        <span class="hero-tag">⚡ Geradores Silenciados</span>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-counter="500" data-suffix="+">500+</div>
+          <div class="hero-stat-label">Eventos Realizados</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-counter="20" data-suffix=" anos">20+ anos</div>
+          <div class="hero-stat-label">Direção Técnica</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num" data-counter="50" data-suffix="+">50+</div>
+          <div class="hero-stat-label">Cidades Atendidas</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">⭐ 4.9/5</div>
+          <div class="hero-stat-label">Avaliação dos Clientes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== SIMULADOR DE ORÇAMENTO ==================== -->
+  <section id="simulador" aria-label="Simulador de Orçamento para Eventos">
+    <div class="container">
+      <div class="simulador-header text-center reveal">
+        <span class="section-badge">✨ Ferramenta Interativa</span>
+        <h2 class="section-title">Simule a Estrutura do seu <span class="accent">Evento</span></h2>
+        <p class="section-desc">Monte os requisitos técnicos em 3 passos simples e receba um orçamento pré-dimensionado no WhatsApp em minutos.</p>
+      </div>
+
+      <div class="simulador-card glass-card reveal reveal-delay-1">
+        <!-- Progress Steps Header -->
+        <div class="simulador-steps">
+          <div class="step-item active" data-step-indicator="1">
+            <span class="step-num">1</span>
+            <span class="step-text">Tipo de Evento</span>
+          </div>
+          <div class="step-divider"></div>
+          <div class="step-item" data-step-indicator="2">
+            <span class="step-num">2</span>
+            <span class="step-text">Porte & Público</span>
+          </div>
+          <div class="step-divider"></div>
+          <div class="step-item" data-step-indicator="3">
+            <span class="step-num">3</span>
+            <span class="step-text">Equipamentos</span>
+          </div>
+        </div>
+
+        <!-- Step Content 1 -->
+        <div class="simulador-step-panel active" data-step="1">
+          <h3 class="step-title">Qual é o tipo do seu evento?</h3>
+          <div class="simulador-options-grid">
+            <label class="option-card">
+              <input type="radio" name="sim-tipo" value="Evento Corporativo" checked>
+              <div class="option-content">
+                <span class="option-icon">🏢</span>
+                <span class="option-name">Corporativo</span>
+                <span class="option-desc">Convenções, congressos, lançamentos e palestras</span>
+              </div>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="sim-tipo" value="Show / Festa / Festival">
+              <div class="option-content">
+                <span class="option-icon">🎤</span>
+                <span class="option-name">Show / Festival</span>
+                <span class="option-desc">Shows ao vivo, festas abertas e festivais</span>
+              </div>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="sim-tipo" value="Casamento / Social VIP">
+              <div class="option-content">
+                <span class="option-icon">💍</span>
+                <span class="option-name">Casamento / Social</span>
+                <span class="option-desc">Recepção, pista de dança e iluminação cênica</span>
+              </div>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="sim-tipo" value="Feira / Stand / Exposição">
+              <div class="option-content">
+                <span class="option-icon">🏛️</span>
+                <span class="option-name">Feiras & Stands</span>
+                <span class="option-desc">Estandes, som pontual e telas de LED</span>
+              </div>
+            </label>
+          </div>
+          <div class="step-actions">
+            <div></div>
+            <button type="button" class="btn btn-primary btn-next-step" onclick="simuladorNext(2)">Próximo Passo →</button>
+          </div>
+        </div>
+
+        <!-- Step Content 2 -->
+        <div class="simulador-step-panel" data-step="2">
+          <h3 class="step-title">Qual a estimativa de público do evento?</h3>
+          <div class="simulador-options-grid">
+            <label class="option-card">
+              <input type="radio" name="sim-porte" value="Pequeno (até 100 pessoas)" checked>
+              <div class="option-content">
+                <span class="option-icon">👥</span>
+                <span class="option-name">Até 100 Pessoas</span>
+                <span class="option-desc">Auditórios compactos, salões e festas íntimas</span>
+              </div>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="sim-porte" value="Médio (100 a 500 pessoas)">
+              <div class="option-content">
+                <span class="option-icon">👨‍👩‍👧‍👦</span>
+                <span class="option-name">100 a 500 Pessoas</span>
+                <span class="option-desc">Casamentos, convenções de médio porte e clubes</span>
+              </div>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="sim-porte" value="Grande (500 a 2.000 pessoas)">
+              <div class="option-content">
+                <span class="option-icon">🎪</span>
+                <span class="option-name">500 a 2.000 Pessoas</span>
+                <span class="option-desc">Shows de médio porte, formaturas e arenas</span>
+              </div>
+            </label>
+            <label class="option-card">
+              <input type="radio" name="sim-porte" value="Mega (Acima de 2.000 pessoas)">
+              <div class="option-content">
+                <span class="option-icon">🏟️</span>
+                <span class="option-name">Acima de 2.000 Pessoas</span>
+                <span class="option-desc">Grandes festivais, feiras ao ar livre e estádios</span>
+              </div>
+            </label>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-secondary" onclick="simuladorNext(1)">← Voltar</button>
+            <button type="button" class="btn btn-primary" onclick="simuladorNext(3)">Próximo Passo →</button>
+          </div>
+        </div>
+
+        <!-- Step Content 3 -->
+        <div class="simulador-step-panel" data-step="3">
+          <h3 class="step-title">Quais estruturas você precisa? (Selecione todas)</h3>
+          <div class="simulador-checkbox-grid">
+            <label class="check-card">
+              <input type="checkbox" name="sim-eq" value="Sonorização Profissional (PA Line Array / Caixas)" checked>
+              <div class="check-content">
+                <span class="check-icon">🔊</span>
+                <div class="check-info">
+                  <strong>Sonorização Profissional</strong>
+                  <span>Line Array, Subwoofers, Mesas Digitais e Microfones</span>
+                </div>
+              </div>
+            </label>
+            <label class="check-card">
+              <input type="checkbox" name="sim-eq" value="Iluminação Cênica & Efeitos (Moving Head Beam)">
+              <div class="check-content">
+                <span class="check-icon">💡</span>
+                <div class="check-info">
+                  <strong>Iluminação Cênica & Efeitos</strong>
+                  <span>Moving Heads, Par LEDs, Iluminação Arquitetônica e Laser</span>
+                </div>
+              </div>
+            </label>
+            <label class="check-card">
+              <input type="checkbox" name="sim-eq" value="Painel de LED High-Def (Indoor / Outdoor 4K)">
+              <div class="check-content">
+                <span class="check-icon">📺</span>
+                <div class="check-info">
+                  <strong>Painel de LED Alta Definição</strong>
+                  <span>Telas de LED 4K para cenografia e transmissão ao vivo</span>
+                </div>
+              </div>
+            </label>
+            <label class="check-card">
+              <input type="checkbox" name="sim-eq" value="Estrutura de Palco & Box Truss">
+              <div class="check-content">
+                <span class="check-icon">🏗️</span>
+                <div class="check-info">
+                  <strong>Palcos & Box Truss</strong>
+                  <span>Praticáveis, praticável pantográfico e treliças de alumínio</span>
+                </div>
+              </div>
+            </label>
+            <label class="check-card">
+              <input type="checkbox" name="sim-eq" value="Tendas e Coberturas">
+              <div class="check-content">
+                <span class="check-icon">⛺</span>
+                <div class="check-info">
+                  <strong>Tendas & Coberturas</strong>
+                  <span>Tendas piramidais e coberturas para proteção do público</span>
+                </div>
+              </div>
+            </label>
+            <label class="check-card">
+              <input type="checkbox" name="sim-eq" value="Gerador de Energia Silenciado">
+              <div class="check-content">
+                <span class="check-icon">⚡</span>
+                <div class="check-info">
+                  <strong>Gerador Silenciado</strong>
+                  <span>Energia ininterrupta de 50kVA a 250kVA com cabos e QTA</span>
+                </div>
+              </div>
+            </label>
+          </div>
+
+          <div class="simulador-summary-box">
+            <div class="summary-inputs">
+              <input type="text" id="sim-cidade" class="form-control" placeholder="Sua Cidade (ex: Rio de Janeiro, Niterói...)">
+              <input type="date" id="sim-data" class="form-control">
+            </div>
+            <button type="button" class="btn btn-whatsapp btn-lg btn-block" onclick="enviarSimulacaoWhatsApp()">
+              🚀 Enviar Cotação Prévia via WhatsApp
+            </button>
+          </div>
+          <div class="step-actions" style="margin-top:1rem;">
+            <button type="button" class="btn btn-secondary" onclick="simuladorNext(2)">← Voltar ao Passo 2</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== SOBRE ==================== -->
+  <section id="sobre" aria-label="Sobre a Brasil Sound">
+    <!-- Halftone local (fundo da seção) -->
+    <canvas id="sobre-halftone-canvas" aria-hidden="true"></canvas>
+
+    <div class="container">
+      <div class="sobre-grid">
+
+        <!-- 3D Speaker -->
+        <div class="sobre-3d-wrapper reveal" aria-label="Speaker 3D interativo — mova o mouse sobre ele">
+          <canvas id="speaker-canvas" aria-hidden="true"></canvas>
+          <p style="position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);font-size:0.65rem;color:var(--clr-text-dim);letter-spacing:0.15em;text-transform:uppercase;pointer-events:none">
+            ↑ Interaja com o mouse
+          </p>
+        </div>
+
+        <div class="sobre-text">
+          <p class="section-label reveal">Experiência & Tradição</p>
+          <h2 class="section-title reveal reveal-delay-1">
+            Mais de <span class="accent">20 Anos de Excelência</span> Técnica em Eventos
+          </h2>
+          <p class="section-desc reveal reveal-delay-2">
+            A <strong>Brasil Sound</strong> é liderada pelo especialista <strong>Bruno Rebello</strong>, técnico de som e produtor com mais de 20 anos de atuação nos maiores palcos do país.
+          </p>
+          <p style="color:var(--clr-text-muted);font-size:var(--fs-sm);line-height:1.8;margin-top:1rem;" class="reveal reveal-delay-3">
+            Nossa bagagem técnica inclui participação em megaeventos históricos como <strong>Copa do Mundo, Olimpíadas Rio 2016 e Réveillon de Copacabana</strong>, além de sonorização para artistas nacionais consagrados como <em>Vanessa da Mata, Dudu Nobre, Blitz, Jota Quest e Barão Vermelho</em>.
+          </p>
+          <p style="color:var(--clr-text-muted);font-size:var(--fs-sm);line-height:1.8;margin-top:0.5rem;" class="reveal reveal-delay-3">
+            Atendemos do pequeno evento corporativo aos maiores festivais do Rio de Janeiro, com planejamento rigoroso, equipamentos de marcas líderes e suporte presencial do início ao fim.
+          </p>
+
+          <div class="sobre-numbers">
+            <div class="sobre-number-card reveal reveal-delay-1 glass-card">
+              <div class="sobre-number" data-counter="500" data-suffix="+">0+</div>
+              <div class="sobre-number-label">Eventos Concluídos</div>
+            </div>
+            <div class="sobre-number-card reveal reveal-delay-2 glass-card">
+              <div class="sobre-number" data-counter="20" data-suffix="+">0+</div>
+              <div class="sobre-number-label">Anos de Mercado</div>
+            </div>
+            <div class="sobre-number-card reveal reveal-delay-3 glass-card">
+              <div class="sobre-number" data-counter="50" data-suffix="+">0+</div>
+              <div class="sobre-number-label">Cidades Atendidas</div>
+            </div>
+            <div class="sobre-number-card reveal reveal-delay-4 glass-card">
+              <div class="sobre-number">100%</div>
+              <div class="sobre-number-label">Equipamento Reserva</div>
+            </div>
+          </div>
+
+          <div style="margin-top:var(--space-md)" class="reveal reveal-delay-4">
+            <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20o%20especialista%20da%20Brasil%20Sound." target="_blank" rel="noopener" class="btn btn-primary" id="sobre-cta">Falar com o Diretor Técnico 📱</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== SERVIÇOS ==================== -->
+  <section id="servicos" aria-label="Nossos Serviços">
+    <div class="container">
+      <div class="servicos-header">
+        <p class="section-label reveal">O que fazemos</p>
+        <h2 class="section-title reveal reveal-delay-1">Nossos <span class="accent">Serviços</span></h2>
+        <p class="section-desc reveal reveal-delay-2" style="margin:0 auto;text-align:center;">
+          Aluguel de som, iluminação, painel de LED, palcos, tendas e geradores no Rio de Janeiro. Passe o mouse sobre os cards para ver detalhes.
+        </p>
+      </div>
+
+      <div class="servicos-grid">
+
+        <!-- Card 1: Sonorização -->
+        <div class="service-card-wrapper reveal reveal-delay-1">
+          <div class="service-card" role="article" aria-label="Sonorização Profissional">
+            <div class="service-card-front">
+              <div class="service-canvas-wrapper">
+                <canvas id="canvas-sonorizacao" aria-hidden="true"></canvas>
+              </div>
+              <div class="service-card-icon-bg"></div>
+              <div class="service-card-label">
+                <div class="service-name">Sonorização</div>
+                <div class="service-tag">Passe o mouse →</div>
+              </div>
+            </div>
+            <div class="service-card-back">
+              <div class="service-back-title">🔊 Sonorização Profissional</div>
+              <p class="service-back-desc">
+                Sistemas de PA de alta potência para shows, eventos corporativos e festivais com clareza e potência impecáveis.
+              </p>
+              <div class="service-features">
+                <div class="service-feature">Line Array profissional</div>
+                <div class="service-feature">Subwoofers de alta potência</div>
+                <div class="service-feature">Monitoração de palco</div>
+                <div class="service-feature">Console digital</div>
+                <div class="service-feature">Técnico especializado</div>
+              </div>
+              <a href="https://wa.me/5521968133247?text=Quero%20or%C3%A7amento%20de%20sonoriza%C3%A7%C3%A3o" target="_blank" rel="noopener" class="service-back-cta" id="cta-sonorizacao">
+                Solicitar Orçamento
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Iluminação -->
+        <div class="service-card-wrapper reveal reveal-delay-2">
+          <div class="service-card" role="article" aria-label="Iluminação Cênica">
+            <div class="service-card-front">
+              <div class="service-canvas-wrapper">
+                <canvas id="canvas-iluminacao" aria-hidden="true"></canvas>
+              </div>
+              <div class="service-card-icon-bg"></div>
+              <div class="service-card-label">
+                <div class="service-name">Iluminação</div>
+                <div class="service-tag">Passe o mouse →</div>
+              </div>
+            </div>
+            <div class="service-card-back">
+              <div class="service-back-title">💡 Iluminação Cênica</div>
+              <p class="service-back-desc">
+                Iluminação cênica e arquitetônica para criar atmosferas únicas em qualquer tipo de evento.
+              </p>
+              <div class="service-features">
+                <div class="service-feature">Moving heads robotizados</div>
+                <div class="service-feature">Iluminação arquitetônica</div>
+                <div class="service-feature">Luz negra e efeitos</div>
+                <div class="service-feature">Programação DMX</div>
+                <div class="service-feature">Laser show</div>
+              </div>
+              <a href="https://wa.me/5521968133247?text=Quero%20or%C3%A7amento%20de%20ilumina%C3%A7%C3%A3o" target="_blank" rel="noopener" class="service-back-cta" id="cta-iluminacao">
+                Solicitar Orçamento
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Painel LED -->
+        <div class="service-card-wrapper reveal reveal-delay-3">
+          <div class="service-card" role="article" aria-label="Painel de LED">
+            <div class="service-card-front">
+              <div class="service-canvas-wrapper">
+                <canvas id="canvas-led" aria-hidden="true"></canvas>
+              </div>
+              <div class="service-card-icon-bg"></div>
+              <div class="service-card-label">
+                <div class="service-name">Painel LED</div>
+                <div class="service-tag">Passe o mouse →</div>
+              </div>
+            </div>
+            <div class="service-card-back">
+              <div class="service-back-title">📺 Painel de LED</div>
+              <p class="service-back-desc">
+                Painéis de LED de alta definição para transmissões ao vivo, cenários e comunicação visual em grandes eventos.
+              </p>
+              <div class="service-features">
+                <div class="service-feature">Alta resolução 4K</div>
+                <div class="service-feature">Painéis indoor/outdoor</div>
+                <div class="service-feature">Transmissão ao vivo</div>
+                <div class="service-feature">Conteúdo personalizado</div>
+                <div class="service-feature">Operador técnico</div>
+              </div>
+              <a href="https://wa.me/5521968133247?text=Quero%20or%C3%A7amento%20de%20painel%20de%20LED" target="_blank" rel="noopener" class="service-back-cta" id="cta-led">
+                Solicitar Orçamento
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Palcos, Tendas e Geradores -->
+        <div class="service-card-wrapper reveal reveal-delay-4">
+          <div class="service-card" role="article" aria-label="Estruturas, Palcos, Tendas e Geradores para Eventos">
+            <div class="service-card-front">
+              <div class="service-canvas-wrapper">
+                <canvas id="canvas-estruturas" aria-hidden="true"></canvas>
+              </div>
+              <div class="service-card-icon-bg"></div>
+              <div class="service-card-label">
+                <div class="service-name">Palcos & Tendas</div>
+                <div class="service-tag">Passe o mouse →</div>
+              </div>
+            </div>
+            <div class="service-card-back">
+              <div class="service-back-title">🏗️ Palcos, Tendas e Geradores</div>
+              <p class="service-back-desc">
+                Aluguel de palcos, tendas, estruturas metálicas e geradores de energia para eventos de todos os portes, com dimensionamento técnico e total segurança.
+              </p>
+              <div class="service-features">
+                <div class="service-feature">Palcos modulares</div>
+                <div class="service-feature">Tendas e coberturas</div>
+                <div class="service-feature">Geradores de energia</div>
+                <div class="service-feature">Treliças de alumínio</div>
+                <div class="service-feature">Dimensionamento técnico</div>
+                <div class="service-feature">Certificação ART</div>
+              </div>
+              <a href="https://wa.me/5521968133247?text=Quero%20or%C3%A7amento%20de%20estruturas%2C%20palcos%2C%20tendas%20ou%20geradores" target="_blank" rel="noopener" class="service-back-cta" id="cta-estruturas">
+                Solicitar Orçamento
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== KITS PRONTOS PARA EVENTOS ==================== -->
+  <section id="kits" aria-label="Kits Prontos para Eventos">
+    <div class="container">
+      <div class="servicos-header text-center">
+        <p class="section-label reveal" style="justify-content:center">Pacotes Completos</p>
+        <h2 class="section-title reveal reveal-delay-1">Kits Prontos de <span class="accent">Equipamentos</span></h2>
+        <p class="section-desc reveal reveal-delay-2" style="margin:0 auto;text-align:center;">
+          Soluções dimensionadas e prontas para uso imediato com transporte, montagem e suporte técnico inclusos.
+        </p>
+      </div>
+
+      <div class="kits-grid">
+        <!-- Kit 1 -->
+        <div class="kit-card glass-card reveal reveal-delay-1">
+          <div class="kit-badge">Mais Pedido B2B</div>
+          <h3 class="kit-title">Kit Corporativo Slim</h3>
+          <p class="kit-desc">Ideal para auditórios, convenções, lançamentos de produtos e palestras de até 200 pessoas.</p>
+          <ul class="kit-features">
+            <li>✔️ 2x Caixas Ativas de Alta Clareza RCF/FBT</li>
+            <li>✔️ 2x Microfones sem Fio Shure ULXD/SLX</li>
+            <li>✔️ 1x Mesa Digital Behringer / Midas</li>
+            <li>✔️ TV 65" 4K ou Painel LED 3x2m P2.9</li>
+            <li>✔️ 4x Par LED Iluminação Cênica para Palco</li>
+            <li>✔️ Técnico de Som & Imagem no Local</li>
+          </ul>
+          <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20do%20Kit%20Corporativo%20Slim" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
+            Solicitar Orçamento do Kit
+          </a>
+        </div>
+
+        <!-- Kit 2 -->
+        <div class="kit-card glass-card kit-highlight reveal reveal-delay-2">
+          <div class="kit-badge highlight-badge">Mais Popular Social</div>
+          <h3 class="kit-title">Kit Festa & Casamento VIP</h3>
+          <p class="kit-desc">Estrutura completa e elegante para recepção, DJ set e pista de dança inesquecível de até 300 pessoas.</p>
+          <ul class="kit-features">
+            <li>✔️ Sistema de Som de Alta Definição com Subwoofers</li>
+            <li>✔️ Estutura Box Truss de Alumínio (Grid de Luz)</li>
+            <li>✔️ 8x Moving Heads Beam 230W + Programação DMX</li>
+            <li>✔️ 12x Refletores Par LED Ambar Cênicos</li>
+            <li>✔️ Estrutura para DJ / Rider Técnico Completo</li>
+            <li>✔️ Técnico de Som e Iluminador de Plantão</li>
+          </ul>
+          <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20do%20Kit%20Festa%20e%20Casamento%20VIP" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
+            Solicitar Orçamento do Kit
+          </a>
+        </div>
+
+        <!-- Kit 3 -->
+        <div class="kit-card glass-card reveal reveal-delay-3">
+          <div class="kit-badge">Alta Potência</div>
+          <h3 class="kit-title">Kit Show & Festival Pro</h3>
+          <p class="kit-desc">Estrutura de grande porte para shows ao vivo, arenas e festivais abertos de 500 a 3.000+ pessoas.</p>
+          <ul class="kit-features">
+            <li>✔️ Sistema PA Line Array de Alta Pressão Sonora</li>
+            <li>✔️ Subwoofers Duplos 18" + Monitoração de Palco</li>
+            <li>✔️ Painel de LED Outdoor 4K P3.9 High Refresh Rate</li>
+            <li>✔️ Palco Modular Praticável Pantográfico + Tenda</li>
+            <li>✔️ Gerador Silenciado de 100kVA com QTA e Cabos</li>
+            <li>✔️ Certificação ART / Engenheiro Responsável</li>
+          </ul>
+          <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20do%20Kit%20Show%20e%20Festival%20Pro" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
+            Solicitar Orçamento do Kit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== GARANTIAS & PROVA SOCIAL ==================== -->
+  <section id="garantias" aria-label="Nossas Garantias Técnicas">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="section-label" style="justify-content:center">Segurança Absoluta</p>
+        <h2 class="section-title">Por que Escolher a <span class="accent">Brasil Sound</span>?</h2>
+        <p class="section-desc" style="margin:0 auto;text-align:center;">Garantimos a entrega perfeita do seu evento com total respaldo técnico e suporte contínuo.</p>
+      </div>
+
+      <div class="garantias-grid">
+        <div class="garantia-card glass-card reveal reveal-delay-1">
+          <div class="garantia-icon">⏱️</div>
+          <h3>Pontualidade Britânica</h3>
+          <p>Chegamos e realizamos a montagem com horas de antecedência. Seu evento começa no minuto exato do cronograma.</p>
+        </div>
+        <div class="garantia-card glass-card reveal reveal-delay-2">
+          <div class="garantia-icon">👨‍💻</div>
+          <h3>Técnico no Local</h3>
+          <p>Nossa equipe técnica fica de plantão durante 100% do evento operando a mesa e garantindo áudio e vídeo sem ruídos.</p>
+        </div>
+        <div class="garantia-card glass-card reveal reveal-delay-3">
+          <div class="garantia-icon">🔄</div>
+          <h3>100% Equipamentos Backup</h3>
+          <p>Levamos peças de reposição e caixas reservas para o local. Risco zero de seu evento parar por falhas de hardware.</p>
+        </div>
+        <div class="garantia-card glass-card reveal reveal-delay-4">
+          <div class="garantia-icon">📜</div>
+          <h3>Laudo Técnico ART/CREA</h3>
+          <p>Fornecemos Anotação de Responsabilidade Técnica (ART) para geradores, estruturas de palco e treliças com vistoria.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== PORTFÓLIO ==================== -->
+  <section id="portfolio" aria-label="Portfólio de Eventos">
+    <div class="container">
+      <div class="portfolio-header">
+        <p class="section-label reveal">Estruturas Reais</p>
+        <h2 class="section-title reveal reveal-delay-1">Portfólio de <span class="accent">Eventos</span></h2>
+        <p class="section-desc reveal reveal-delay-2" style="margin:0 auto;text-align:center;">Veja alguns dos nossos trabalhos de sonorização, iluminação e LED no Estado do Rio de Janeiro.</p>
+      </div>
+
+      <div class="portfolio-filters reveal reveal-delay-2">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="show">Shows</button>
+        <button class="filter-btn" data-filter="corporativo">Corporativo</button>
+        <button class="filter-btn" data-filter="casamento">Casamentos</button>
+        <button class="filter-btn" data-filter="festival">Festivais</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Item 1: Show -->
+        <div class="portfolio-item reveal reveal-delay-1" data-category="show">
+          <div class="portfolio-img-wrapper">
+            <picture>
+                <source type="image/webp" srcset="assets/images/show-640.webp 640w, assets/images/show.webp 1024w" sizes="(max-width: 768px) 100vw, 640px">
+                <img src="assets/images/show.jpg" width="1024" height="1024" alt="Show ao vivo com Line Array e Painel LED no Rio de Janeiro" loading="lazy">
+              </picture>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-title">Show com Line Array & LED</div>
+            <div class="portfolio-cat">Show ao Vivo · Sonorização Pro + Painel LED 4K</div>
+          </div>
+        </div>
+
+        <!-- Item 2: Corporativo -->
+        <div class="portfolio-item reveal reveal-delay-2" data-category="corporativo">
+          <div class="portfolio-img-wrapper">
+            <picture>
+                <source type="image/webp" srcset="assets/images/corporativo-640.webp 640w, assets/images/corporativo.webp 1024w" sizes="(max-width: 768px) 100vw, 640px">
+                <img src="assets/images/corporativo.jpg" width="1024" height="1024" alt="Convenção corporativa com estrutura audiovisual no RJ" loading="lazy">
+              </picture>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-title">Convenção Corporativa</div>
+            <div class="portfolio-cat">Corporativo · Telas de LED + Microfonia Shure</div>
+          </div>
+        </div>
+
+        <!-- Item 3: Casamento -->
+        <div class="portfolio-item reveal reveal-delay-3" data-category="casamento">
+          <div class="portfolio-img-wrapper">
+            <picture>
+                <source type="image/webp" srcset="assets/images/casamento-640.webp 640w, assets/images/casamento.webp 1024w" sizes="(max-width: 768px) 100vw, 640px">
+                <img src="assets/images/casamento.jpg" width="1024" height="1024" alt="Iluminação cênica de casamento em ambiente aberto no RJ" loading="lazy">
+              </picture>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-title">Casamento com Luz Cênica</div>
+            <div class="portfolio-cat">Casamento · Iluminação Cênica + Pista DJ</div>
+          </div>
+        </div>
+
+        <!-- Item 4: Festival -->
+        <div class="portfolio-item reveal reveal-delay-1" data-category="festival">
+          <div class="portfolio-img-wrapper">
+            <picture>
+                <source type="image/webp" srcset="assets/images/festival-640.webp 640w, assets/images/festival.webp 1024w" sizes="(max-width: 768px) 100vw, 640px">
+                <img src="assets/images/festival.jpg" width="1024" height="1024" alt="Estrutura de grande festival com palco e tendas no RJ" loading="lazy">
+              </picture>
+          </div>
+          <div class="portfolio-overlay">
+            <div class="portfolio-title">Festival ao Ar Livre</div>
+            <div class="portfolio-cat">Festival · Palcos, Tendas e Gerador Silenciado</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== ONDE ATUAMOS ==================== -->
+  <section id="atuacao" aria-label="Onde Atuamos">
+    <div class="container">
+      <div class="atuacao-grid">
+
+        <div>
+          <p class="section-label reveal">Cobertura Geográfica</p>
+          <h2 class="section-title reveal reveal-delay-1">
+            Atendimento em Todo o <span class="accent">Estado do RJ</span>
+          </h2>
+          <p class="section-desc reveal reveal-delay-2">
+            Com base estratégica e frota própria de transporte, atendemos com rapidez e infraestrutura completa em toda a Região Metropolitana, Região Serrana, Região dos Lagos e Baixada Fluminense.
+          </p>
+
+          <div class="cidades-list reveal reveal-delay-3">
+            <div class="cidade-item"><span class="cidade-dot"></span>Rio de Janeiro (Capital)</div>
+            <div class="cidade-item"><span class="cidade-dot"></span>Niterói & São Gonçalo</div>
+            <div class="cidade-item"><span class="cidade-dot"></span>Teresópolis & Petrópolis</div>
+            <div class="cidade-item"><span class="cidade-dot"></span>Cabo Frio, Búzios & Região dos Lagos</div>
+            <div class="cidade-item"><span class="cidade-dot"></span>Duque de Caxias & Nova Iguaçu</div>
+            <div class="cidade-item"><span class="cidade-dot"></span>Macaé & Campos dos Goytacazes</div>
+          </div>
+
+          <div style="margin-top:var(--space-md)" class="reveal reveal-delay-4">
+            <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Gostaria%20de%20verificar%20se%20voc%C3%AAs%20atendem%20minha%20cidade." target="_blank" rel="noopener" class="btn btn-secondary">Consulte sua Cidade no WhatsApp 💬</a>
+          </div>
+        </div>
+
+                <!-- 3D Globe com mapa e checkpoints no RJ -->
+        <div class="globe-wrapper reveal reveal-delay-2" aria-label="Globo 3D interativo com mapa — arraste para girar">
+          <canvas id="globe-canvas" aria-hidden="true"></canvas>
+          <div id="globe-tooltip" style="position:absolute;background:rgba(13,13,26,0.95);border:1px solid rgba(174, 200, 54,0.3);border-radius:8px;padding:8px 12px;font-size:0.75rem;display:none;pointer-events:none;z-index:10;backdrop-filter:blur(8px);">
+            <strong></strong><br><span style="color:var(--clr-accent-gold)"></span>
+          </div>
+          <p class="globe-hint">🖱️ Arraste para girar · Passe o mouse nos pontos</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== DEPOIMENTOS ==================== -->
+  <section id="depoimentos" aria-label="Depoimentos de Clientes">
+    <div class="container">
+      <div class="depoimentos-header">
+        <p class="section-label reveal" style="justify-content:center">Quem já contratou</p>
+        <h2 class="section-title reveal reveal-delay-1">Depoimentos <span class="accent">Reais</span></h2>
+      </div>
+
+      <div class="testimonials-carousel reveal reveal-delay-2">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"A Brasil Sound transformou nosso festival. A sonorização em Line Array estava potente e extremamente limpa, e a equipe do Bruno Rebello foi impecável na montagem."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">MC</div>
+              <div>
+                <div class="author-name">Marcos Costa</div>
+                <div class="author-event">Produtor de Eventos — Rio de Janeiro</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Contratamos para nossa convenção corporativa. O painel de LED ficou incrível, a transmissão não travou nada e o áudio das palestras estava super nitido."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AF</div>
+              <div>
+                <div class="author-name">Ana Ferreira</div>
+                <div class="author-event">Diretora de Marketing — Niterói</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"A iluminação cênica no meu casamento no campo superou todas as expectativas. Parecia um cenário de cinema. Recomendamos de olhos fechados!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">JL</div>
+              <div>
+                <div class="author-name">Juliana Lima</div>
+                <div class="author-event">Noiva — Petrópolis</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Mais de 4.000 pessoas no nosso festival e o gerador de energia com a sonorização da Brasil Sound rodaram 12 horas sem nenhuma falha. Excelente serviço!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">RP</div>
+              <div>
+                <div class="author-name">Rodrigo Pimentel</div>
+                <div class="author-event">Organizador de Festival — Macaé</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="carousel-prev" aria-label="Anterior">&#8592;</button>
+        <div class="carousel-dots">
+          <div class="carousel-dot active"></div>
+          <div class="carousel-dot"></div>
+          <div class="carousel-dot"></div>
+          <div class="carousel-dot"></div>
+        </div>
+        <button class="carousel-btn" id="carousel-next" aria-label="Próximo">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== FAQ ==================== -->
+  <section id="faq" aria-label="Perguntas Frequentes">
+    <div class="container">
+      <div class="text-center reveal">
+        <p class="section-label" style="justify-content:center">Tire suas dúvidas</p>
+        <h2 class="section-title">Perguntas <span class="accent">Frequentes</span></h2>
+      </div>
+
+      <div class="faq-accordion reveal reveal-delay-1" style="max-width:800px;margin:2rem auto 0;">
+        <details class="faq-item glass-card">
+          <summary class="faq-question">Com quanta antecedência devo reservar os equipamentos?</summary>
+          <div class="faq-answer">
+            Recomendamos reservar com a maior antecedência possível para garantir a disponibilidade dos equipamentos e a data em nossa agenda técnica, especialmente para datas festivas e fins de semana de alta temporada.
+          </div>
+        </details>
+
+        <details class="faq-item glass-card">
+          <summary class="faq-question">A equipe realiza a montagem, desmontagem e operação no local?</summary>
+          <div class="faq-answer">
+            Sim! Todos os nossos contratos incluem frete, montagem técnica antecedente, testes prévios de áudio e iluminação, operação profissional durante o evento e desmontagem rápida.
+          </div>
+        </details>
+
+        <details class="faq-item glass-card">
+          <summary class="faq-question">Quais cidades no Rio de Janeiro vocês atendem?</summary>
+          <div class="faq-answer">
+            Atendemos a capital do Rio de Janeiro, Niterói, São Gonçalo, Baixada Fluminense, Região Serrana (Teresópolis, Petrópolis), Região dos Lagos (Cabo Frio, Búzios) e todo o Estado do RJ.
+          </div>
+        </details>
+
+        <details class="faq-item glass-card">
+          <summary class="faq-question">O que acontece se houver uma oscilação na rede elétrica do local?</summary>
+          <div class="faq-answer">
+            Para eventos de médio e grande porte, disponibilizamos ou recomendamos nossos Geradores de Energia Silenciados com QTA (Quadro de Transferência Automática) e estabilização de tensão, garantindo energia ininterrupta.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-line" aria-hidden="true"></div>
+
+  <!-- ==================== CONTATO ==================== -->
+  <section id="contato" aria-label="Entre em Contato">
+    <div class="container">
+      <div class="contato-grid">
+
+        <div class="contato-info">
+          <p class="section-label reveal">Atendimento Rápido</p>
+          <h2 class="section-title reveal reveal-delay-1">Solicite um <span class="accent">Orçamento</span></h2>
+          <p class="section-desc reveal reveal-delay-2">
+            Fale diretamente com nossa equipe de engenharia e produção. Respondemos rapidamente com o dimensionamento exato para o seu evento.
+          </p>
+
+          <div class="contato-channels reveal reveal-delay-3">
+            <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="contato-channel" id="contato-whatsapp">
+              <div class="channel-icon whatsapp">📱</div>
+              <div>
+                <div class="channel-label">WhatsApp (Direto)</div>
+                <div class="channel-value">(21) 96813-3247</div>
+              </div>
+            </a>
+            <a href="https://instagram.com/brasilsound" target="_blank" rel="noopener" class="contato-channel" id="contato-instagram">
+              <div class="channel-icon instagram">📸</div>
+              <div>
+                <div class="channel-label">Instagram</div>
+                <div class="channel-value">@brasilsound</div>
+              </div>
+            </a>
+            <a href="mailto:contato@brasilsound.com.br" class="contato-channel" id="contato-email">
+              <div class="channel-icon email">✉️</div>
+              <div>
+                <div class="channel-label">E-mail</div>
+                <div class="channel-value">contato@brasilsound.com.br</div>
+              </div>
+            </a>
+            <a href="tel:+5521968133247" class="contato-channel" id="contato-telefone">
+              <div class="channel-icon phone">📞</div>
+              <div>
+                <div class="channel-label">Telefone</div>
+                <div class="channel-value">(21) 96813-3247</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contato-form glass-card reveal reveal-delay-2">
+          <div class="form-title">Envie uma Mensagem Direta</div>
+          <form id="contato-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name">Seu Nome *</label>
+                <input type="text" id="form-name" name="name" class="form-control" placeholder="Seu nome completo" required>
+              </div>
+              <div class="form-group">
+                <label for="form-phone">Seu WhatsApp *</label>
+                <input type="tel" id="form-phone" name="phone" class="form-control" placeholder="(21) 96813-3247" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-event">Tipo de Evento *</label>
+                <select id="form-event" name="event" class="form-control" required>
+                  <option value="">Selecione...</option>
+                  <option value="corporativo">Evento Corporativo</option>
+                  <option value="show">Show / Festa / Festival</option>
+                  <option value="casamento">Casamento / Social</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="form-date">Data do Evento</label>
+                <input type="date" id="form-date" name="date" class="form-control">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="form-city">Cidade / Bairro</label>
+              <input type="text" id="form-city" name="city" class="form-control" placeholder="Ex: Rio de Janeiro, Niterói...">
+            </div>
+            <div class="form-group">
+              <label for="form-message">Detalhes do Evento</label>
+              <textarea id="form-message" name="message" class="form-control" placeholder="Descreva estimativa de público, local e os equipamentos desejados..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-whatsapp" id="form-submit" style="width:100%;justify-content:center;font-size:1.05rem;">
+              <span>📱</span> Solicitar Orçamento via WhatsApp
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" style="margin-bottom:1rem;display:inline-flex">
+            <div class="logo-icon">🎵</div>
+            Brasil <span>Sound</span>
+          </a>
+          <p class="footer-desc">
+            Locação de equipamentos e estrutura completa para eventos no Rio de Janeiro: sonorização, iluminação cênica, painéis de LED 4K, palcos, tendas e geradores silenciados há mais de 20 anos.
+          </p>
+          <div class="footer-socials">
+            <a href="https://instagram.com/brasilsound" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">📸</a>
+            <a href="https://wa.me/5521968133247" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp">💬</a>
+            <a href="mailto:contato@brasilsound.com.br" class="social-btn" aria-label="E-mail">✉️</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navegação</div>
+          <ul class="footer-links">
+            <li><a href="#simulador" class="footer-link">Simulador 360°</a></li>
+            <li><a href="#sobre" class="footer-link">Sobre Nós</a></li>
+            <li><a href="#servicos" class="footer-link">Serviços & Kits</a></li>
+            <li><a href="#portfolio" class="footer-link">Portfólio</a></li>
+            <li><a href="#garantias" class="footer-link">Garantias</a></li>
+            <li><a href="#contato" class="footer-link">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Serviços</div>
+          <ul class="footer-links">
+            <li><a href="#servicos" class="footer-link">Sonorização Line Array</a></li>
+            <li><a href="#servicos" class="footer-link">Iluminação Moving Head</a></li>
+            <li><a href="#servicos" class="footer-link">Painel de LED 4K</a></li>
+            <li><a href="#servicos" class="footer-link">Palcos & Box Truss</a></li>
+            <li><a href="#servicos" class="footer-link">Geradores Silenciados</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Contato Direto</div>
+          <ul class="footer-links">
+            <li><a href="tel:+5521968133247" class="footer-link">📞 (21) 96813-3247</a></li>
+            <li><a href="https://wa.me/5521968133247" target="_blank" class="footer-link">💬 WhatsApp On-line</a></li>
+            <li><a href="mailto:contato@brasilsound.com.br" class="footer-link">✉️ contato@brasilsound.com.br</a></li>
+            <li><span class="footer-link" style="cursor:default">📍 Rio de Janeiro & Região - RJ</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Brasil Sound. Todos os direitos reservados.</span>
+        <span>Tecnologia Three.js & Alta Performance no Rio de Janeiro</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Interactive Float Widget -->
+  <div class="whatsapp-widget" id="whatsapp-widget">
+    <div class="whatsapp-popover" id="whatsapp-popover">
+      <div class="popover-header">
+        <div class="popover-avatar">BS</div>
+        <div class="popover-status">
+          <strong>Brasil Sound — Atendimento</strong>
+          <span class="status-online"><span class="pulse-dot"></span> Online agora</span>
+        </div>
+      </div>
+      <div class="popover-body">
+        Olá! Precisa de um orçamento rápido para o som, iluminação ou painel de LED do seu evento?
+      </div>
+      <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20meu%20evento." target="_blank" rel="noopener" class="popover-btn">
+        Falar no WhatsApp agora 💬
+      </a>
+    </div>
+
+    <a href="https://wa.me/5521968133247?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="whatsapp-float" id="whatsapp-float" aria-label="Chamar no WhatsApp">
+      💬
+      <span class="widget-badge">1</span>
+    </a>
+  </div>
+
+  <!-- Three.js (local, sets global THREE) -->
+  <script src="js/three.min.js"></script>
+  <!-- Project scripts (classic, load in order) -->
+  <script src="js/utils.js"></script>
+  <script src="js/halftone.js"></script>
+  <script src="js/three-hero.js"></script>
+  <script src="js/three-speaker.js"></script>
+  <script src="js/three-cards.js"></script>
+  <script src="js/three-globe.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

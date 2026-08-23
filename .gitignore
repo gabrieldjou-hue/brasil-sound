@@ -1,0 +1,8 @@
+# Dados internos de consulta de SEO — NÃO subir para o servidor
+Dados SEO/
+
+# Ambiente / build
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,213 @@
+/* ============================================
+   BRASIL SOUND — Animations & Keyframes
+   ============================================ */
+
+/* --- Entrance Animations --- */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(30px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* --- Scroll Indicator --- */
+@keyframes scrollBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: 1; }
+  50%       { transform: translateX(-50%) translateY(8px); opacity: 0.4; }
+}
+
+/* --- WhatsApp Pulse --- */
+@keyframes whatsappPulse {
+  0%   { box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 0 rgba(37,211,102,0.4); }
+  70%  { box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 20px rgba(37,211,102,0); }
+  100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 0 rgba(37,211,102,0); }
+}
+
+/* --- Glow Breathe --- */
+@keyframes glowBreathe {
+  0%, 100% { box-shadow: 0 0 20px rgba(174, 200, 54, 0.3); }
+  50%       { box-shadow: 0 0 50px rgba(174, 200, 54, 0.7); }
+}
+
+/* --- Counter Count Up (JS-triggered) --- */
+@keyframes numberCountUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Gradient Shift --- */
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* --- Float --- */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-12px); }
+}
+
+/* --- Spin Slow --- */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* --- Ripple --- */
+@keyframes ripple {
+  from { transform: scale(0); opacity: 0.6; }
+  to   { transform: scale(4); opacity: 0; }
+}
+
+/* --- Applied Utility Classes --- */
+.animate-float { animation: float 4s ease-in-out infinite; }
+.animate-spin-slow { animation: spinSlow 20s linear infinite; }
+.animate-glow { animation: glowBreathe 3s ease-in-out infinite; }
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradientShift 4s ease infinite;
+}
+
+/* --- Gradient Text --- */
+.gradient-text {
+  background: linear-gradient(135deg, var(--clr-accent-gold), var(--clr-accent-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.gradient-text-anim {
+  background: linear-gradient(90deg, var(--clr-accent-gold), var(--clr-accent-cyan), var(--clr-accent-purple), var(--clr-accent-gold));
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradientShift 5s ease infinite;
+}
+
+/* --- Glitch Effect (for logo/hero) --- */
+@keyframes glitch {
+  0%, 100% { text-shadow: none; transform: translate(0); }
+  20% { text-shadow: -2px 0 #00E5FF, 2px 0 #AEC836; transform: translate(-2px, 0); }
+  40% { text-shadow: 2px 0 #7C3AED, -2px 0 #00E5FF; transform: translate(2px, 0); }
+  60% { text-shadow: -2px 0 #AEC836, 2px 0 #7C3AED; transform: translate(-1px, 0); }
+  80% { text-shadow: 2px 0 #00E5FF, -2px 0 #AEC836; transform: translate(1px, 0); }
+}
+.glitch:hover {
+  animation: glitch 0.4s ease-in-out;
+}
+
+/* --- Hero Background Radial Gradient --- */
+.hero-bg-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-bg-glow-1 {
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(174, 200, 54,0.08) 0%, transparent 70%);
+  top: -100px;
+  right: -100px;
+  animation: float 8s ease-in-out infinite;
+}
+.hero-bg-glow-2 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0,229,255,0.06) 0%, transparent 70%);
+  bottom: 50px;
+  left: -50px;
+  animation: float 10s ease-in-out infinite reverse;
+}
+.hero-bg-glow-3 {
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(124,58,237,0.08) 0%, transparent 70%);
+  top: 50%;
+  left: 40%;
+  animation: float 6s ease-in-out infinite 2s;
+}
+
+/* --- Section Decorative Lines --- */
+.section-line {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--clr-border), transparent);
+  margin: 0;
+}
+
+/* --- Glass Cards Hover Glow --- */
+.glass-card {
+  background: var(--clr-glass-bg);
+  border: 1px solid var(--clr-glass-border);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: border-color var(--transition-med), box-shadow var(--transition-med);
+}
+.glass-card:hover {
+  border-color: rgba(174, 200, 54, 0.25);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px rgba(174, 200, 54,0.1);
+}
+
+/* --- Divider with Icon --- */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  margin: var(--space-md) 0;
+}
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--clr-border);
+}
+.divider-icon {
+  color: var(--clr-accent-gold);
+  font-size: 1.2rem;
+}
+
+/* --- Equalizer visual bars (decorative HTML fallback) --- */
+.eq-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 40px;
+}
+.eq-bar {
+  width: 4px;
+  background: var(--clr-accent-gold);
+  border-radius: 2px 2px 0 0;
+  animation: eqAnim 1.2s ease-in-out infinite;
+  opacity: 0.7;
+}
+.eq-bar:nth-child(1) { animation-delay: 0.0s; }
+.eq-bar:nth-child(2) { animation-delay: 0.1s; }
+.eq-bar:nth-child(3) { animation-delay: 0.2s; }
+.eq-bar:nth-child(4) { animation-delay: 0.3s; }
+.eq-bar:nth-child(5) { animation-delay: 0.4s; }
+.eq-bar:nth-child(6) { animation-delay: 0.2s; }
+.eq-bar:nth-child(7) { animation-delay: 0.1s; }
+
+@keyframes eqAnim {
+  0%, 100% { height: 8px; }
+  50%       { height: 36px; }
+}
